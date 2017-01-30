@@ -1,8 +1,8 @@
 Welcome to the core wiki!
 
-  from Library import GRCGraphics as GRC
+    from Library import GRCGraphics as GRC
 
-   def main():
+    def main():
 
         # define size of graphics windows
         windowWidth = 300
@@ -24,6 +24,5 @@ Welcome to the core wiki!
       # click to close window
       gWindow.waitForClick()
 
-
-   # call main function
-   main()
+    # call main function
+    main()
